@@ -9,9 +9,10 @@ https://www.python.org/ftp/python/3.13.3/python-3.13.3-amd64.exe
 3. После завершения установки открыть командную строку в Windows и там ввести текст (можно скопировать отсюда и вставить через правую кнопку мыши) и нажать Enter:
 `pip install pyTelegramBotAPI`
 
+Процесс установки будет выглядеть примерно так:
 ![pip](https://github.com/user-attachments/assets/0d5f2e43-8dea-4b7f-b1d0-e3e24929b855)
 
-4. Скачать последний релиз (архив с python файлами) https://github.com/adc-san/rogaine_tg_bot/archive/refs/tags/v0.9.zip
+4. Скачать последний релиз (архив с файлами) https://github.com/adc-san/rogaine_tg_bot/archive/refs/tags/v0.9.zip
 
 5. Распаковать архив с ботом
 
