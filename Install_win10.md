@@ -4,15 +4,20 @@
 https://www.python.org/ftp/python/3.13.3/python-3.13.3-amd64.exe
 
 2. Запустить установку, выбрать обе галочки на первом экране установки и нажать Install Now
+![py_inst](https://github.com/user-attachments/assets/abcd0ffd-386b-4825-8105-7424b145f100)
 
 3. После завершения установки открыть командную строку в Windows и там ввести текст (можно скопировать отсюда и вставить через правую кнопку мыши) и нажать Enter:
 `pip install pyTelegramBotAPI`
+
+Выглядит так: 
+![pip](https://github.com/user-attachments/assets/0d5f2e43-8dea-4b7f-b1d0-e3e24929b855)
 
 4. Скачать последний релиз (архив с python файлами) https://github.com/adc-san/rogaine_tg_bot/archive/refs/tags/v0.9.zip
 
 5. Распаковать архив с ботом
 
 6. Файл config.py правой кнопкой мыши - открыть с помощью, и выбрать Блокнот.
+![config](https://github.com/user-attachments/assets/a3667d63-2dcf-47c1-a612-94203c1ef218)
 
 7. Вставить токен бота внутрь кавычек вместо текста про здесь должен быть токен.
 
@@ -20,7 +25,7 @@ https://www.python.org/ftp/python/3.13.3/python-3.13.3-amd64.exe
 
 9. Запустить 1start.bat
 Должно открыться окно приветствия бота, без вывода ошибок, вот так:
-
+![botstart](https://github.com/user-attachments/assets/2a5f06f1-b132-469e-b3e2-e7974e3f31dd)
 
 Теперь бот работает с твоего компьютера, пока это окно открыто.
 Чтобы изменить что-то в конфиге последовательность такая:
