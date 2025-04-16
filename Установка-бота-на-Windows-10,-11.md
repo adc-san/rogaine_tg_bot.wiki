@@ -14,7 +14,7 @@ https://www.python.org/ftp/python/3.13.3/python-3.13.3-amd64.exe
 
 4. Скачать последний релиз ([архив с файлами](../archive/refs/tags/v0.9.zip))
 
-5. Распаковать архив с ботом
+5. Распаковать архив
 
 6. Файл config.py правой кнопкой мыши - открыть с помощью, и выбрать Блокнот.
 ![config](https://github.com/user-attachments/assets/a3667d63-2dcf-47c1-a612-94203c1ef218)
